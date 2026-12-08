@@ -79,7 +79,7 @@ func (p *Profile) Close() {
 // masqueProxy is the session's MASQUE proxy for Options, so the client takes
 // HTTP/3 where the browser does. Without a proxy there is nothing for it to
 // stand next to.
-func masqueProxy(p browserscale.ProxyConfig) string {
+func masqueProxy(p browserscale.Proxy) string {
 	if p.Host == "" {
 		return ""
 	}
@@ -88,7 +88,7 @@ func masqueProxy(p browserscale.ProxyConfig) string {
 
 // proxyURL turns the session's proxy into a URL for Options. Empty host =>
 // direct connection.
-func proxyURL(p browserscale.ProxyConfig) string {
+func proxyURL(p browserscale.Proxy) string {
 	if p.Host == "" {
 		return ""
 	}

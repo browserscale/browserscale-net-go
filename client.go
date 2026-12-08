@@ -26,8 +26,8 @@ type Options struct {
 	Proxy string
 
 	// MasqueProxy is the "host:port" of a MASQUE proxy (CONNECT-UDP, RFC 9298)
-	// that carries HTTP/3 of requests sent through Proxy, as
-	// BrowserConfig.WithMasque does for a session; everything else keeps using
+	// that carries HTTP/3 of requests sent through Proxy, as Proxy.Masque of
+	// the SDK's RentOptions does for a session; everything else keeps using
 	// Proxy. It gets Proxy's credentials. Requires Proxy.
 	MasqueProxy string
 

@@ -9,6 +9,7 @@ func TestChromeBrands(t *testing.T) {
 		124: `"Chromium";v="124", "Google Chrome";v="124", "Not-A.Brand";v="99"`,
 		131: `"Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"`,
 		157: `"Not-A.Brand";v="99", "Google Chrome";v="157", "Chromium";v="157"`,
+		158: `"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"`,
 	} {
 		if got := chromeBrands(major); got != want {
 			t.Errorf("chromeBrands(%d)\n got  %s\n want %s", major, got, want)
