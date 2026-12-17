@@ -1,5 +1,5 @@
-github.com/browserscale/browserscale-go v1.17.0 h1:Etzq4hV3J01hjXBARr8RZgEuuYzmWOnt6d18zg2Bkvo=
-github.com/browserscale/browserscale-go v1.17.0/go.mod h1:Nie6J6gbZoNEbK2eILpjZNWLKpZG2xMWfuJpNoreMhA=
+github.com/browserscale/browserscale-go v1.18.0 h1:YKAEhyNnIhxkp0GasYg6zvtRUCpOBak2dkBMVOp0p58=
+github.com/browserscale/browserscale-go v1.18.0/go.mod h1:Nie6J6gbZoNEbK2eILpjZNWLKpZG2xMWfuJpNoreMhA=
 github.com/ebitengine/purego v0.11.2 h1:WWiTx8rD8zYdOwSj8O/NiNbsOvSAgJMTlyV1XlbUSeU=
 github.com/ebitengine/purego v0.11.2/go.mod h1:DCHPP08djqhNSoTfImcnHYQRZmd0qhakvrozqaEYhGQ=
 github.com/go-logr/logr v1.4.2 h1:6pFjapn8bFcIbiKo3XT4j/BhANplGihG6tvd+8rYgrY=
